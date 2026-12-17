@@ -1,0 +1,175 @@
+{
+  "students": [
+    {
+      "id": 1,
+      "name": "Aisha Bello",
+      "level": 400
+    },
+    {
+      "id": 2,
+      "name": "Chidi Okafor",
+      "level": 400
+    },
+    {
+      "id": 3,
+      "name": "Tunde Adeyemi",
+      "level": 300
+    },
+    {
+      "name": "abdullahi muhammad",
+      "level": 100,
+      "id": 4
+    }
+  ],
+  "attendance": [
+    {
+      "id": 1,
+      "studentId": 1,
+      "date": "2026-12-07",
+      "course": "CSC401",
+      "status": "present"
+    },
+    {
+      "id": 2,
+      "studentId": 2,
+      "date": "2026-12-07",
+      "course": "CSC401",
+      "status": "late"
+    },
+    {
+      "id": 3,
+      "studentId": 3,
+      "date": "2026-12-07",
+      "course": "CSC301",
+      "status": "absent"
+    },
+    {
+      "studentId": 4,
+      "course": "CYB 301",
+      "date": "2026-12-11",
+      "status": "present",
+      "id": 4
+    },
+    {
+      "course": "CSC301",
+      "status": "late",
+      "studentId": 4,
+      "date": "2026-12-11",
+      "id": 5
+    }
+  ],
+  "invoices": [
+    {
+      "id": 1,
+      "studentId": 1,
+      "amount": 150000,
+      "paid": 150000
+    },
+    {
+      "id": 2,
+      "studentId": 2,
+      "amount": 150000,
+      "paid": 150000
+    },
+    {
+      "id": 3,
+      "studentId": 3,
+      "amount": 120000,
+      "paid": 50000
+    },
+    {
+      "studentId": 4,
+      "amount": 350000,
+      "paid": 50000,
+      "id": 4
+    }
+  ],
+  "timetable": [
+    {
+      "id": 1,
+      "course": "CSC401",
+      "day": "Monday",
+      "start": "09:00",
+      "end": "11:00",
+      "room": "LT3"
+    },
+    {
+      "id": 2,
+      "course": "CSC301",
+      "day": "Monday",
+      "start": "10:00",
+      "end": "12:00",
+      "room": "LT2"
+    },
+    {
+      "course": "CYB 301",
+      "day": "Wednesday",
+      "start": "08:30",
+      "end": "22:00",
+      "room": "LT3",
+      "id": 3
+    }
+  ],
+  "notifications": [
+    {
+      "id": 1,
+      "message": "Second semester fees are due",
+      "read": false
+    }
+  ],
+  "auditLogs": [
+    {
+      "time": "2026-12-11T10:21:46.744Z",
+      "action": "Changed Aisha Bello (CSC401, 2026-12-07) from present to late",
+      "id": 1
+    },
+    {
+      "time": "2026-12-11T10:21:52.926Z",
+      "action": "Changed Aisha Bello (CSC401, 2026-12-07) from late to present",
+      "id": 2
+    },
+    {
+      "time": "2026-12-11T10:46:11.515Z",
+      "action": "Marked abdullahi muhammad present for CYB 301 on 2026-12-11",
+      "id": 3
+    },
+    {
+      "time": "2026-12-11T10:49:04.362Z",
+      "action": "Marked abdullahi muhammad late for CSC301 on 2026-12-11",
+      "id": 4
+    }
+  ],
+  "payments": [
+    {
+      "id": 1,
+      "invoiceId": 1,
+      "amount": 150000,
+      "date": "2026-11-16"
+    },
+    {
+      "id": 2,
+      "invoiceId": 2,
+      "amount": 75000,
+      "date": "2026-11-23"
+    },
+    {
+      "invoiceId": 2,
+      "amount": 75000,
+      "date": "2026-12-11",
+      "id": 3
+    },
+    {
+      "invoiceId": 3,
+      "amount": 50000,
+      "date": "2026-12-11",
+      "id": 4
+    },
+    {
+      "invoiceId": 4,
+      "amount": 50000,
+      "date": "2026-12-11",
+      "status": "confirmed",
+      "id": 5
+    }
+  ]
+}
