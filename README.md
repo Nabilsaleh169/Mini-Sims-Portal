@@ -2,9 +2,8 @@
 
 A compact Student Information Management portal that brings attendance, fee tracking, the timetable and alerts into one dashboard. Built as a front end final project with React, Redux and TypeScript.
 
-**Live project:** [ADD NETLIFY LINK HERE]
-**Presentation slides (PDF):** [ADD SLIDES LINK HERE]
-**Colour palette:** [ADD PALETTE LINK HERE]
+Live project: [https://minisimsportal.netlify.app]
+Presentation slides (PDF): [https://github.com/Nabilsaleh169/Mini-Sims-Portal/blob/main/Presentation.pdf]
 
 ## Features
 
