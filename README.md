@@ -51,9 +51,7 @@ There is no password. On the login screen, choose **Log in as Admin**, or pick a
 
 This is a demo login only, so it is not real security. A real system needs passwords and a backend that checks permissions, because hiding pages in the front end does not protect the data.
 
-## How the live site stores data
 
-JSON Server cannot run on Netlify. In the built (live) version, the app uses a small replacement (`src/services/localApi.ts`) that starts with the sample data in `db.json` and saves changes in the visitor's browser. Each visitor therefore sees only their own changes. On a computer, `npm run dev` uses JSON Server as normal.
 
 ## Screenshots
 
